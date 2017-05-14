@@ -1,1 +1,1 @@
-[Xilinx SDAccel Development Environment](https://github.com/sakinder/SDAccel/wiki/r2)
+[SDAccel Development Environment](https://github.com/sakinder/SDAccel/wiki/r2)
