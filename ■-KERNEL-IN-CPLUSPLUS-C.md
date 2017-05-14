@@ -1,5 +1,5 @@
 Expressing a Kernel in C/C++ 
-
+> **ONLY WORKS WITH VIVADO HLS INSIDE SDACCEL.**
 The kernel for matrix multiplication can be expressed in C/C++ code that can be synthesized by
 the Vivado® HLS tool. For kernels captured in this way, the SDAccel™ development
 environment supports all of the optimization techniques available in Vivado HLS. The only thing
