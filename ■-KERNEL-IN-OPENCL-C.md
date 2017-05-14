@@ -1,5 +1,7 @@
 Expressing a Kernel in OpenCL C
-
+The SDAccel™ environment supports the OpenCL™ language constructs and built in functions
+from the OpenCL 1.0 embedded profile. The following is an example of an OpenCL kernel for
+matrix multiplication that can be compiled with the SDAccel environment.
 ```C
 __kernel __attribute__ ((reqd_work_group_size(16,16,1)))
 void mult(__global int* a, __global int* b, __global int* output)
