@@ -1,4 +1,11 @@
 Expressing a Kernel in C/C++ 
+
+The kernel for matrix multiplication can be expressed in C/C++ code that can be synthesized by
+the Vivado® HLS tool. For kernels captured in this way, the SDAccel™ development
+environment supports all of the optimization techniques available in Vivado HLS. The only thing
+that the user has to keep in mind is that expressing kernels in this way requires compliance with
+a specific function signature style.
+
 ```C
 void mmult(int *a, int *b, int *output)
 {
