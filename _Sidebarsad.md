@@ -1,1 +1,0 @@
-[SDAccel D-Environment](https://github.com/sakinder/SDAccel/wiki/r2)
