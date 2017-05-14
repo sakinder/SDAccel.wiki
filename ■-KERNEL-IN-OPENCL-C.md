@@ -18,3 +18,6 @@ void mult(__global int* a, __global int* b, __global int* output)
 	return;
 }
 ```
+
+IMPORTANT: Standard C libraries such as math.h can not be used in OpenCL C kernel. Use OpenCL built-in
+C functions instead.
