@@ -8,6 +8,6 @@ __kernel void hello_kernel(__global char16 *msg) {
 }
 ```
 
-Every kernel declaration must start with __kernel.
-■ Every kernel function must return void.
-■ Some platforms won’t compile kernels without arguments.
+* Every kernel declaration must start with __kernel.
+* Every kernel function must return void.
+* Some platforms won’t compile kernels without arguments.
