@@ -1,1 +1,1 @@
-kernel opencl structure
+A basic kernel: hello_kernel.cl
