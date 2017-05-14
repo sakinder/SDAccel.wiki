@@ -1,1 +1,1 @@
-[SDAccel Development Environment](https://github.com/sakinder/SDAccel/wiki/r2)
+[SDAccel D-Environment](https://github.com/sakinder/SDAccel/wiki/r2)
