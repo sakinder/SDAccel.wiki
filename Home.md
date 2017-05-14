@@ -24,7 +24,18 @@ Board | Device Name | Software Version
 PCIE-7V3 | Product Description
 ----------------|---------------------
 Application |Data Center,Network Accelerator,High Performance Computing (HPC),Data Processing,System Modelling ,Market Analysis
-Features | Board Format : Half-Length, low profile x8 PCIe form factor,Host I/F-PCI Express® Gen3 x8,Target Device-Xilinx® Virtex® 7 : XC7VX690T-2 - FFG1157C,ECC-SODIMM : Two 8GB ECC-SODIMM for memory speeds up to 1333MT/s,FLASH-1GBit of BPI x 16 configuration flash,Front IO-Dual SFP+ cages for high speed optical communication including 10Gigabit Ethernet.,Other IO-Dual SATA Interfaces
+Features | Board Format : Half-Length,low profile x8 PCIe form factor,Host I/F-PCI Express® Gen3 x8,Target Device-Xilinx® Virtex® 7 : XC7VX690T-2 - FFG1157C,ECC-SODIMM : Two 8GB ECC-SODIMM for memory speeds up to 1333MT/s,FLASH-1GBit of BPI x 16 configuration flash,Front IO-Dual SFP+ cages for high speed optical communication including 10Gigabit Ethernet.,Other IO-Dual SATA Interfaces
+
+KU115 | Product Description
+----------------|---------------------
+Application | Intensive applications,specifically targeting the fast-growing markets for live video transcoding,data analytics,and artificial intelligence (AI) applications using machine learning
+Features | Delivers 10-30x performance acceleration over traditional CPUs with a card designed to support 75W
+
+
+PCIE-KU3 | Product Description
+----------------|---------------------
+Application |Data Center,Network Accelerator,High Performance Computing (HPC),Data Processing,System Modelling ,Market Analysis
+Features | Board Format : Half-Length,low profile x8 PCIe form factor,Host I/F-PCI Express® Gen3 x8,Target Device-Xilinx® Virtex® 7 : XC7VX690T-2 - FFG1157C,ECC-SODIMM : Two 8GB ECC-SODIMM for memory speeds up to 1333MT/s,FLASH-1GBit of BPI x 16 configuration flash,Front IO-Dual SFP+ cages for high speed optical communication including 10Gigabit Ethernet.,Other IO-Dual SATA Interfaces
 
 ## HARDWARE PLATFORM
 * SDACCEL XILINX
