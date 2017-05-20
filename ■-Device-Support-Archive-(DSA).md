@@ -123,6 +123,6 @@ update_compile_order -fileset sim_1
 
 ***
 
-* open_run impl_1
-* write_dsa -include_bit
-* validate_dsa xcl_design.dsa -verbose
+1. * open_run impl_1
+2. * write_dsa -include_bit
+3. * validate_dsa xcl_design.dsa -verbose
