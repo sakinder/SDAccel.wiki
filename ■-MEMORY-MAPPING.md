@@ -7,6 +7,19 @@
 * LOCAL MEMORY
 * PRIVATE MEMORY
 
+> For devices using an FPGA device, the physical mapping of the OpenCL memory model is the
+following:
+
+* Host memory is any memory connected to the host processor only.
+* Global and constant memories are any memory that is connected to the FPGA device. These
+are usually memory chips that are physically connected to the FPGA device. The host
+processor has access to these memory banks through infrastructure in the FPGA base
+device.
+* Local memory is memory inside of the FPGA device. This memory is typically implemented
+using block RAM elements in the FPGA fabric.
+* Private memory is memory inside of the FPGA device. This memory is typically implemented
+using registers in the FPGA fabric in order to minimize latency to the compute data path in
+the processing element.
 
 ## HOST MEMORY
 >_**[HOST PROCESSOR ONLY]:**_
