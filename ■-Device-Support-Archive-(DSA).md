@@ -126,3 +126,57 @@ update_compile_order -fileset sim_1
 1. open_run impl_1
 2. write_dsa -include_bit
 3. validate_dsa xcl_design.dsa -verbose
+***
+```
+write_dsa -include_bit
+INFO: [Vivado 12-4895] Creating DSA: xilinx_xil-accel-rd-ku115_4ddr-xpr_3_2.dsa ...
+Writing placer database...
+Writing XDEF routing.
+Writing XDEF routing logical nets.
+Writing XDEF routing special nets.
+Write XDEF Complete: Time (s): cpu = 00:02:49 ; elapsed = 00:00:55 . Memory (MB): peak = 6796.766 ; gain = 459.152
+INFO: [Common 17-1381] The checkpoint 'C:/RTL/V2016x/P/V64Vx2/vivado/xcl_design/.Xil/Vivado-30812-SakinderLaptop1/dsa/xilinx_xil-accel-rd-ku115_4ddr-xpr_3_2.dcp' has been generated.
+write_checkpoint: Time (s): cpu = 00:03:42 ; elapsed = 00:01:41 . Memory (MB): peak = 6796.766 ; gain = 459.152
+Command: write_cfgmem -force -format mcs -interface spix8 -size 1024 -loadbit {up 0x4000000 C:/RTL/V2016x/P/V64Vx2/vivado/xcl_design/.Xil/Vivado-30812-SakinderLaptop1/dsa/xilinx_xil-accel-rd-ku115_4ddr-xpr_3_2.bit} -file C:/RTL/V2016x/P/V64Vx2/vivado/xcl_design/.Xil/Vivado-30812-SakinderLaptop1/dsa/firmware/xilinx_xil-accel-rd-ku115_4ddr-xpr_3_2.mcs
+Creating config memory files...
+Creating bitstream load up from address 0x04000000
+Loading bitfile C:/RTL/V2016x/P/V64Vx2/vivado/xcl_design/.Xil/Vivado-30812-SakinderLaptop1/dsa/xilinx_xil-accel-rd-ku115_4ddr-xpr_3_2.bit
+Writing file C:/RTL/V2016x/P/V64Vx2/vivado/xcl_design/.Xil/Vivado-30812-SakinderLaptop1/dsa/firmware/xilinx_xil-accel-rd-ku115_4ddr-xpr_3_2_primary.mcs
+Writing file C:/RTL/V2016x/P/V64Vx2/vivado/xcl_design/.Xil/Vivado-30812-SakinderLaptop1/dsa/firmware/xilinx_xil-accel-rd-ku115_4ddr-xpr_3_2_secondary.mcs
+Writing log file C:/RTL/V2016x/P/V64Vx2/vivado/xcl_design/.Xil/Vivado-30812-SakinderLaptop1/dsa/firmware/xilinx_xil-accel-rd-ku115_4ddr-xpr_3_2_primary.prm
+===================================
+Configuration Memory information
+===================================
+File Format        MCS
+Interface          SPIX8
+Size               512M
+Start Address      0x00000000
+End Address        0x1FFFFFFF
+
+Addr1         Addr2         Date                    File(s)
+0x02000000    0x02BD2E07    May 19 23:10:56 2017    C:/RTL/V2016x/P/V64Vx2/vivado/xcl_design/.Xil/Vivado-30812-SakinderLaptop1/dsa/xilinx_xil-accel-rd-ku115_4ddr-xpr_3_2.bit
+Writing log file C:/RTL/V2016x/P/V64Vx2/vivado/xcl_design/.Xil/Vivado-30812-SakinderLaptop1/dsa/firmware/xilinx_xil-accel-rd-ku115_4ddr-xpr_3_2_secondary.prm
+===================================
+Configuration Memory information
+===================================
+File Format        MCS
+Interface          SPIX8
+Size               512M
+Start Address      0x00000000
+End Address        0x1FFFFFFF
+
+Addr1         Addr2         Date                    File(s)
+0x02000000    0x02BD2E07    May 19 23:10:56 2017    C:/RTL/V2016x/P/V64Vx2/vivado/xcl_design/.Xil/Vivado-30812-SakinderLaptop1/dsa/xilinx_xil-accel-rd-ku115_4ddr-xpr_3_2.bit
+2 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+write_cfgmem completed successfully
+write_cfgmem: Time (s): cpu = 00:00:40 ; elapsed = 00:00:38 . Memory (MB): peak = 6796.766 ; gain = 0.000
+INFO: [Vivado 12-4896] Successfully created DSA: C:/RTL/V2016x/P/V64Vx2/vivado/xcl_design/xilinx_xil-accel-rd-ku115_4ddr-xpr_3_2.dsa
+write_dsa: Time (s): cpu = 00:04:53 ; elapsed = 00:02:48 . Memory (MB): peak = 6796.766 ; gain = 459.152
+C:/RTL/V2016x/P/V64Vx2/vivado/xcl_design/xilinx_xil-accel-rd-ku115_4ddr-xpr_3_2.dsa
+validate_dsa xilinx_xil-accel-rd-ku115_4ddr-xpr_3_2.dsa -verbose
+INFO: [Vivado 12-4468] Found XML metadata file: dsa.xml
+INFO: [Vivado 12-4464] Found BIT file: xilinx_xil-accel-rd-ku115_4ddr-xpr_3_2.bit
+INFO: [Vivado 12-4465] Found DCP file: xilinx_xil-accel-rd-ku115_4ddr-xpr_3_2.dcp
+INFO: [Vivado 12-4466] Found MCS file in firmware directory: xilinx_xil-accel-rd-ku115_4ddr-xpr_3_2_primary.mcs
+INFO: [Vivado 12-4466] Found MCS file in firmware directory: xilinx_xil-accel-rd-ku115_4ddr-xpr_3_2_secondary.mcs
+```
