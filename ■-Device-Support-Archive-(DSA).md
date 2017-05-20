@@ -127,7 +127,9 @@ update_compile_order -fileset sim_1
 2. write_dsa -include_bit
 3. validate_dsa xcl_design.dsa -verbose
 ***
-```
+# VIVADO CONSOLE
+
+```tcl 
 write_dsa -include_bit
 INFO: [Vivado 12-4895] Creating DSA: xilinx_xil-accel-rd-ku115_4ddr-xpr_3_2.dsa ...
 Writing placer database...
